@@ -1,0 +1,19 @@
+{
+  "name": "metermitra-monorepo",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "web",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n web,server -c magenta,cyan \"npm --workspace=web run dev\" \"npm --workspace=server run dev\"",
+    "build": "npm --workspace=web run build && npm --workspace=server run build",
+    "start": "npm --workspace=server run start",
+    "test": "./node_modules/.bin/vitest run --root . shared && npm --workspace=web run test && npm --workspace=server run test",
+    "lint": "npm --workspace=web run lint"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

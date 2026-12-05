@@ -1,0 +1,252 @@
+[
+  {
+    "id": "fc-road-shared-stand",
+    "name": "FC Road Shared Stand",
+    "lat": 18.5226,
+    "lng": 73.8414,
+    "nearMetro": "Shivajinagar",
+    "routes": [
+      {
+        "to": "Swargate Bus Stand, Pune",
+        "toLat": 18.5018,
+        "toLng": 73.8636,
+        "km": 4.8,
+        "perSeatFare": 25,
+        "isSample": true
+      },
+      {
+        "to": "Pune Railway Station",
+        "toLat": 18.5289,
+        "toLng": 73.8744,
+        "km": 3.7,
+        "perSeatFare": 20,
+        "isSample": true
+      }
+    ]
+  },
+  {
+    "id": "shivajinagar-metro-stand",
+    "name": "Shivajinagar Metro Gate 2 Stand",
+    "lat": 18.5308,
+    "lng": 73.8475,
+    "nearMetro": "Shivajinagar",
+    "routes": [
+      {
+        "to": "Swargate Bus Stand, Pune",
+        "toLat": 18.5018,
+        "toLng": 73.8636,
+        "km": 4.5,
+        "perSeatFare": 25,
+        "isSample": true
+      },
+      {
+        "to": "Vanaz Metro Station, Kothrud",
+        "toLat": 18.5089,
+        "toLng": 73.8041,
+        "km": 5.8,
+        "perSeatFare": 30,
+        "isSample": true
+      },
+      {
+        "to": "Aundh",
+        "toLat": 18.5602,
+        "toLng": 73.8037,
+        "km": 6.5,
+        "perSeatFare": 30,
+        "isSample": true
+      }
+    ]
+  },
+  {
+    "id": "civil-court-stand",
+    "name": "Civil Court Interchange Stand",
+    "lat": 18.5236,
+    "lng": 73.8548,
+    "nearMetro": "Civil Court",
+    "routes": [
+      {
+        "to": "Swargate Bus Stand, Pune",
+        "toLat": 18.5018,
+        "toLng": 73.8636,
+        "km": 2.7,
+        "perSeatFare": 15,
+        "isSample": true
+      },
+      {
+        "to": "Deccan Gymkhana",
+        "toLat": 18.5167,
+        "toLng": 73.8415,
+        "km": 2.4,
+        "perSeatFare": 15,
+        "isSample": true
+      }
+    ]
+  },
+  {
+    "id": "swargate-jedhe-stand",
+    "name": "Swargate Jedhe Chowk Stand",
+    "lat": 18.5018,
+    "lng": 73.8636,
+    "nearMetro": "Swargate",
+    "routes": [
+      {
+        "to": "Katraj Chowk, Pune",
+        "toLat": 18.4529,
+        "toLng": 73.855,
+        "km": 6.2,
+        "perSeatFare": 30,
+        "isSample": true
+      },
+      {
+        "to": "Hadapsar",
+        "toLat": 18.5089,
+        "toLng": 73.926,
+        "km": 7.6,
+        "perSeatFare": 35,
+        "isSample": true
+      }
+    ]
+  },
+  {
+    "id": "pcmc-bhavan-stand",
+    "name": "PCMC Bhavan Shared Stand",
+    "lat": 18.6279,
+    "lng": 73.8031,
+    "nearMetro": "PCMC",
+    "routes": [
+      {
+        "to": "Nigdi",
+        "toLat": 18.6517,
+        "toLng": 73.7685,
+        "km": 5.4,
+        "perSeatFare": 25,
+        "isSample": true
+      },
+      {
+        "to": "Wakad",
+        "toLat": 18.5987,
+        "toLng": 73.7604,
+        "km": 6.8,
+        "perSeatFare": 30,
+        "isSample": true
+      }
+    ]
+  },
+  {
+    "id": "vanaz-metro-stand",
+    "name": "Vanaz Metro Shared Stand",
+    "lat": 18.5089,
+    "lng": 73.8041,
+    "nearMetro": "Vanaz",
+    "routes": [
+      {
+        "to": "Warje",
+        "toLat": 18.4865,
+        "toLng": 73.7968,
+        "km": 3.9,
+        "perSeatFare": 20,
+        "isSample": true
+      },
+      {
+        "to": "Shivajinagar Metro Station, Pune",
+        "toLat": 18.5308,
+        "toLng": 73.8475,
+        "km": 5.8,
+        "perSeatFare": 30,
+        "isSample": true
+      }
+    ]
+  },
+  {
+    "id": "ramwadi-metro-stand",
+    "name": "Ramwadi Metro Shared Stand",
+    "lat": 18.5529,
+    "lng": 73.9096,
+    "nearMetro": "Ramwadi",
+    "routes": [
+      {
+        "to": "Viman Nagar, Pune",
+        "toLat": 18.5679,
+        "toLng": 73.9143,
+        "km": 2.6,
+        "perSeatFare": 15,
+        "isSample": true
+      },
+      {
+        "to": "Kharadi",
+        "toLat": 18.5538,
+        "toLng": 73.9477,
+        "km": 5.9,
+        "perSeatFare": 30,
+        "isSample": true
+      }
+    ]
+  },
+  {
+    "id": "nal-stop-stand",
+    "name": "Nal Stop Metro Stand",
+    "lat": 18.5112,
+    "lng": 73.8295,
+    "nearMetro": "Nal Stop",
+    "routes": [
+      {
+        "to": "Swargate Bus Stand, Pune",
+        "toLat": 18.5018,
+        "toLng": 73.8636,
+        "km": 4.2,
+        "perSeatFare": 20,
+        "isSample": true
+      }
+    ]
+  },
+  {
+    "id": "mandai-metro-stand",
+    "name": "Mandai Metro Shared Stand",
+    "lat": 18.5125,
+    "lng": 73.8562,
+    "nearMetro": "Mandai",
+    "routes": [
+      {
+        "to": "Swargate Bus Stand, Pune",
+        "toLat": 18.5018,
+        "toLng": 73.8636,
+        "km": 1.6,
+        "perSeatFare": 15,
+        "isSample": true
+      },
+      {
+        "to": "Pune Railway Station",
+        "toLat": 18.5289,
+        "toLng": 73.8744,
+        "km": 2.9,
+        "perSeatFare": 20,
+        "isSample": true
+      }
+    ]
+  },
+  {
+    "id": "pune-station-stand",
+    "name": "Pune Railway Station Auto Gate Stand",
+    "lat": 18.5289,
+    "lng": 73.8744,
+    "nearMetro": "Pune Railway Station",
+    "routes": [
+      {
+        "to": "Viman Nagar, Pune",
+        "toLat": 18.5679,
+        "toLng": 73.9143,
+        "km": 6.9,
+        "perSeatFare": 30,
+        "isSample": true
+      },
+      {
+        "to": "Koregaon Park, Pune",
+        "toLat": 18.5362,
+        "toLng": 73.894,
+        "km": 3.6,
+        "perSeatFare": 20,
+        "isSample": true
+      }
+    ]
+  }
+]
